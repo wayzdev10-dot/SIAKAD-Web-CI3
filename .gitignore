@@ -1,0 +1,47 @@
+.DS_Store
+
+application/cache/*
+!application/cache/index.html
+
+application/logs/*
+!application/logs/index.html
+
+!application/*/.htaccess
+
+tests/mocks/database/ci_test.sqlite
+
+user_guide_src/build/*
+user_guide_src/cilexer/build/*
+user_guide_src/cilexer/dist/*
+user_guide_src/cilexer/pycilexer.egg-info/*
+/vendor/
+
+# IDE Files
+#-------------------------
+/nbproject/
+.idea/*
+.sixth/
+.agents/
+.codex/
+
+## Sublime Text cache files
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+/tests/tests/
+/tests/results/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+application/config/development/
+application/config/testing/
+application/config/production/
+
+# Runtime/user uploads and local test artifacts
+assets/foto/*
+!assets/foto/.gitkeep
+/student*.png
